@@ -1,5 +1,4 @@
 # PROJET DEVELOPPEMENT WEB AOUT
-liens du trello :https://trello.com/b/Be8H2aVG/projet-devweb-aout
 Grégoire Antoine 2TL2                                                                                                                                      Projet Développement web aout 2020 
 
 Rapport projet développement web aout 2020
@@ -14,7 +13,7 @@ Le projet consiste en un site de réservation en ligne pour ces viennoiseries du
 
 
 ## 3.	User Stories
-
+[Users stories](https://github.com/GregoireAntoine/ProjetDevWebaout/tree/master/users%20stories)
 ## 4.	Architecture
 Le site fonctionne sur base de formulaire envoyé et de requête reçu de la base de donnée.
 Les premières requêtes effectuées sur la base de données seront celles de login ou d’inscription. Ensuite lorsque l’utilisateur s’est loggé ou inscrit il a accès à l’ensemble du site.
@@ -44,3 +43,4 @@ Le point le plus difficile à avaler pour moi est le fait de ne pas avoir réuss
 Mais ce projet m’a aussi permit de me renouer d’amitié avec la partie database/backend qui avant ce projet m’avait toujours beaucoup fait peur au vu d’une certaine incompréhension logique de cette partie du développement web. 
 
 
+[Trello](https://trello.com/b/Be8H2aVG/projet-devweb-aout)
